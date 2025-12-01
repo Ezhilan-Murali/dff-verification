@@ -1,0 +1,38 @@
+# run 1000ns
+Reset done
+[GEN]: Din = x, Dout = x
+[DRV]: Din = x, Dout = x
+[MON]: Din = x, Dout = x
+[ref]: Din = x, Dout = x
+[score]: Din = x, Dout = x
+The value matched
+---------------
+[GEN]: Din = 0, Dout = x
+[DRV]: Din = 0, Dout = x
+[MON]: Din = 0, Dout = 0
+[ref]: Din = 0, Dout = x
+[score]: Din = 0, Dout = 0
+The value matched
+---------------
+[GEN]: Din = 1, Dout = x
+[DRV]: Din = 1, Dout = x
+[MON]: Din = 1, Dout = 1
+[ref]: Din = 1, Dout = x
+[score]: Din = 1, Dout = 1
+The value matched
+---------------
+[GEN]: Din = 1, Dout = x
+[DRV]: Din = 1, Dout = x
+[MON]: Din = 1, Dout = 1
+[ref]: Din = 1, Dout = x
+[score]: Din = 1, Dout = 1
+The value matched
+---------------
+[GEN]: Din = 0, Dout = x
+[DRV]: Din = 0, Dout = x
+[MON]: Din = 0, Dout = 0
+[ref]: Din = 0, Dout = x
+[score]: Din = 0, Dout = 0
+The value matched
+---------------
+$finish called at time : 230 ns
